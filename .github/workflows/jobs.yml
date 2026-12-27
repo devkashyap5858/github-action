@@ -9,7 +9,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: "validate html file"
-        run: test -f index.js
+        run: test -f index.html
 
   validate-js:
     runs-on: ubuntu-latest
