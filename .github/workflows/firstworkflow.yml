@@ -8,5 +8,5 @@ jobs:
           run: echo "Hello this is first workflow by github action"
         - name: "By github action"
           run: echo "By github action"
-        - name: "Field job intentional"
+        - name: "Field job intentionally"
           run: exit 1
