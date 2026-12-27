@@ -23,6 +23,7 @@ jobs:
 
   validate-code:
     runs-on: ubuntu-latest
+    needs: [validate-html, validate-js]
 
     steps:
       - name: "get repo code"
